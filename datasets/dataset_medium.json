@@ -1,0 +1,1010 @@
+{
+  "depot": "Depot",
+  "vehicle_capacity": 120,
+  "parcels": [
+    {
+      "parcel_id": "P001",
+      "weight": 11,
+      "priority": 84,
+      "deadline": 19,
+      "destination": "Zone_34"
+    },
+    {
+      "parcel_id": "P002",
+      "weight": 6,
+      "priority": 43,
+      "deadline": 7,
+      "destination": "Zone_21"
+    },
+    {
+      "parcel_id": "P003",
+      "weight": 4,
+      "priority": 43,
+      "deadline": 13,
+      "destination": "Zone_9"
+    },
+    {
+      "parcel_id": "P004",
+      "weight": 11,
+      "priority": 92,
+      "deadline": 10,
+      "destination": "Zone_30"
+    },
+    {
+      "parcel_id": "P005",
+      "weight": 6,
+      "priority": 19,
+      "deadline": 1,
+      "destination": "Zone_30"
+    },
+    {
+      "parcel_id": "P006",
+      "weight": 10,
+      "priority": 82,
+      "deadline": 4,
+      "destination": "Zone_5"
+    },
+    {
+      "parcel_id": "P007",
+      "weight": 9,
+      "priority": 37,
+      "deadline": 17,
+      "destination": "Zone_17"
+    },
+    {
+      "parcel_id": "P008",
+      "weight": 3,
+      "priority": 54,
+      "deadline": 3,
+      "destination": "Zone_16"
+    },
+    {
+      "parcel_id": "P009",
+      "weight": 6,
+      "priority": 46,
+      "deadline": 6,
+      "destination": "Zone_29"
+    },
+    {
+      "parcel_id": "P010",
+      "weight": 9,
+      "priority": 100,
+      "deadline": 10,
+      "destination": "Zone_34"
+    },
+    {
+      "parcel_id": "P011",
+      "weight": 1,
+      "priority": 95,
+      "deadline": 18,
+      "destination": "Zone_20"
+    },
+    {
+      "parcel_id": "P012",
+      "weight": 11,
+      "priority": 23,
+      "deadline": 5,
+      "destination": "Zone_17"
+    },
+    {
+      "parcel_id": "P013",
+      "weight": 2,
+      "priority": 23,
+      "deadline": 24,
+      "destination": "Zone_36"
+    },
+    {
+      "parcel_id": "P014",
+      "weight": 3,
+      "priority": 44,
+      "deadline": 10,
+      "destination": "Zone_39"
+    },
+    {
+      "parcel_id": "P015",
+      "weight": 4,
+      "priority": 53,
+      "deadline": 7,
+      "destination": "Zone_17"
+    },
+    {
+      "parcel_id": "P016",
+      "weight": 9,
+      "priority": 72,
+      "deadline": 9,
+      "destination": "Zone_4"
+    },
+    {
+      "parcel_id": "P017",
+      "weight": 2,
+      "priority": 91,
+      "deadline": 14,
+      "destination": "Zone_18"
+    },
+    {
+      "parcel_id": "P018",
+      "weight": 1,
+      "priority": 10,
+      "deadline": 11,
+      "destination": "Zone_9"
+    },
+    {
+      "parcel_id": "P019",
+      "weight": 11,
+      "priority": 43,
+      "deadline": 6,
+      "destination": "Zone_29"
+    },
+    {
+      "parcel_id": "P020",
+      "weight": 9,
+      "priority": 100,
+      "deadline": 14,
+      "destination": "Zone_36"
+    },
+    {
+      "parcel_id": "P021",
+      "weight": 1,
+      "priority": 24,
+      "deadline": 3,
+      "destination": "Zone_10"
+    },
+    {
+      "parcel_id": "P022",
+      "weight": 9,
+      "priority": 14,
+      "deadline": 12,
+      "destination": "Zone_38"
+    },
+    {
+      "parcel_id": "P023",
+      "weight": 9,
+      "priority": 28,
+      "deadline": 14,
+      "destination": "Zone_9"
+    },
+    {
+      "parcel_id": "P024",
+      "weight": 1,
+      "priority": 49,
+      "deadline": 12,
+      "destination": "Zone_3"
+    },
+    {
+      "parcel_id": "P025",
+      "weight": 6,
+      "priority": 36,
+      "deadline": 22,
+      "destination": "Zone_16"
+    },
+    {
+      "parcel_id": "P026",
+      "weight": 11,
+      "priority": 23,
+      "deadline": 12,
+      "destination": "Zone_36"
+    },
+    {
+      "parcel_id": "P027",
+      "weight": 7,
+      "priority": 89,
+      "deadline": 24,
+      "destination": "Zone_10"
+    },
+    {
+      "parcel_id": "P028",
+      "weight": 4,
+      "priority": 30,
+      "deadline": 6,
+      "destination": "Zone_27"
+    },
+    {
+      "parcel_id": "P029",
+      "weight": 1,
+      "priority": 32,
+      "deadline": 24,
+      "destination": "Zone_22"
+    },
+    {
+      "parcel_id": "P030",
+      "weight": 7,
+      "priority": 95,
+      "deadline": 24,
+      "destination": "Zone_16"
+    },
+    {
+      "parcel_id": "P031",
+      "weight": 5,
+      "priority": 30,
+      "deadline": 23,
+      "destination": "Zone_7"
+    },
+    {
+      "parcel_id": "P032",
+      "weight": 7,
+      "priority": 14,
+      "deadline": 16,
+      "destination": "Zone_15"
+    },
+    {
+      "parcel_id": "P033",
+      "weight": 4,
+      "priority": 68,
+      "deadline": 12,
+      "destination": "Zone_20"
+    },
+    {
+      "parcel_id": "P034",
+      "weight": 4,
+      "priority": 38,
+      "deadline": 1,
+      "destination": "Zone_13"
+    },
+    {
+      "parcel_id": "P035",
+      "weight": 7,
+      "priority": 52,
+      "deadline": 9,
+      "destination": "Zone_5"
+    },
+    {
+      "parcel_id": "P036",
+      "weight": 5,
+      "priority": 54,
+      "deadline": 21,
+      "destination": "Zone_33"
+    },
+    {
+      "parcel_id": "P037",
+      "weight": 7,
+      "priority": 96,
+      "deadline": 18,
+      "destination": "Zone_22"
+    },
+    {
+      "parcel_id": "P038",
+      "weight": 1,
+      "priority": 24,
+      "deadline": 9,
+      "destination": "Zone_12"
+    },
+    {
+      "parcel_id": "P039",
+      "weight": 10,
+      "priority": 43,
+      "deadline": 2,
+      "destination": "Zone_7"
+    },
+    {
+      "parcel_id": "P040",
+      "weight": 10,
+      "priority": 65,
+      "deadline": 12,
+      "destination": "Zone_21"
+    },
+    {
+      "parcel_id": "P041",
+      "weight": 7,
+      "priority": 87,
+      "deadline": 17,
+      "destination": "Zone_8"
+    },
+    {
+      "parcel_id": "P042",
+      "weight": 7,
+      "priority": 83,
+      "deadline": 7,
+      "destination": "Zone_17"
+    },
+    {
+      "parcel_id": "P043",
+      "weight": 1,
+      "priority": 100,
+      "deadline": 14,
+      "destination": "Zone_1"
+    },
+    {
+      "parcel_id": "P044",
+      "weight": 9,
+      "priority": 78,
+      "deadline": 22,
+      "destination": "Zone_13"
+    },
+    {
+      "parcel_id": "P045",
+      "weight": 6,
+      "priority": 65,
+      "deadline": 3,
+      "destination": "Zone_22"
+    },
+    {
+      "parcel_id": "P046",
+      "weight": 10,
+      "priority": 50,
+      "deadline": 22,
+      "destination": "Zone_8"
+    },
+    {
+      "parcel_id": "P047",
+      "weight": 12,
+      "priority": 48,
+      "deadline": 17,
+      "destination": "Zone_20"
+    },
+    {
+      "parcel_id": "P048",
+      "weight": 11,
+      "priority": 62,
+      "deadline": 11,
+      "destination": "Zone_26"
+    },
+    {
+      "parcel_id": "P049",
+      "weight": 12,
+      "priority": 47,
+      "deadline": 18,
+      "destination": "Zone_9"
+    },
+    {
+      "parcel_id": "P050",
+      "weight": 4,
+      "priority": 63,
+      "deadline": 22,
+      "destination": "Zone_25"
+    },
+    {
+      "parcel_id": "P051",
+      "weight": 11,
+      "priority": 32,
+      "deadline": 20,
+      "destination": "Zone_37"
+    },
+    {
+      "parcel_id": "P052",
+      "weight": 5,
+      "priority": 61,
+      "deadline": 18,
+      "destination": "Zone_1"
+    },
+    {
+      "parcel_id": "P053",
+      "weight": 5,
+      "priority": 46,
+      "deadline": 7,
+      "destination": "Zone_28"
+    },
+    {
+      "parcel_id": "P054",
+      "weight": 10,
+      "priority": 87,
+      "deadline": 21,
+      "destination": "Zone_21"
+    },
+    {
+      "parcel_id": "P055",
+      "weight": 8,
+      "priority": 66,
+      "deadline": 15,
+      "destination": "Zone_14"
+    },
+    {
+      "parcel_id": "P056",
+      "weight": 9,
+      "priority": 70,
+      "deadline": 24,
+      "destination": "Zone_11"
+    },
+    {
+      "parcel_id": "P057",
+      "weight": 11,
+      "priority": 20,
+      "deadline": 10,
+      "destination": "Zone_33"
+    },
+    {
+      "parcel_id": "P058",
+      "weight": 11,
+      "priority": 91,
+      "deadline": 20,
+      "destination": "Zone_22"
+    },
+    {
+      "parcel_id": "P059",
+      "weight": 2,
+      "priority": 40,
+      "deadline": 22,
+      "destination": "Zone_20"
+    },
+    {
+      "parcel_id": "P060",
+      "weight": 4,
+      "priority": 35,
+      "deadline": 5,
+      "destination": "Zone_2"
+    },
+    {
+      "parcel_id": "P061",
+      "weight": 1,
+      "priority": 41,
+      "deadline": 16,
+      "destination": "Zone_5"
+    },
+    {
+      "parcel_id": "P062",
+      "weight": 8,
+      "priority": 63,
+      "deadline": 21,
+      "destination": "Zone_37"
+    },
+    {
+      "parcel_id": "P063",
+      "weight": 4,
+      "priority": 99,
+      "deadline": 13,
+      "destination": "Zone_32"
+    },
+    {
+      "parcel_id": "P064",
+      "weight": 7,
+      "priority": 41,
+      "deadline": 5,
+      "destination": "Zone_1"
+    },
+    {
+      "parcel_id": "P065",
+      "weight": 2,
+      "priority": 64,
+      "deadline": 8,
+      "destination": "Zone_12"
+    },
+    {
+      "parcel_id": "P066",
+      "weight": 12,
+      "priority": 76,
+      "deadline": 15,
+      "destination": "Zone_4"
+    },
+    {
+      "parcel_id": "P067",
+      "weight": 9,
+      "priority": 41,
+      "deadline": 4,
+      "destination": "Zone_30"
+    },
+    {
+      "parcel_id": "P068",
+      "weight": 3,
+      "priority": 69,
+      "deadline": 22,
+      "destination": "Zone_34"
+    },
+    {
+      "parcel_id": "P069",
+      "weight": 9,
+      "priority": 86,
+      "deadline": 11,
+      "destination": "Zone_29"
+    },
+    {
+      "parcel_id": "P070",
+      "weight": 10,
+      "priority": 74,
+      "deadline": 14,
+      "destination": "Zone_36"
+    },
+    {
+      "parcel_id": "P071",
+      "weight": 8,
+      "priority": 30,
+      "deadline": 24,
+      "destination": "Zone_31"
+    },
+    {
+      "parcel_id": "P072",
+      "weight": 8,
+      "priority": 43,
+      "deadline": 8,
+      "destination": "Zone_18"
+    },
+    {
+      "parcel_id": "P073",
+      "weight": 9,
+      "priority": 72,
+      "deadline": 21,
+      "destination": "Zone_16"
+    },
+    {
+      "parcel_id": "P074",
+      "weight": 5,
+      "priority": 66,
+      "deadline": 3,
+      "destination": "Zone_19"
+    },
+    {
+      "parcel_id": "P075",
+      "weight": 4,
+      "priority": 44,
+      "deadline": 11,
+      "destination": "Zone_21"
+    },
+    {
+      "parcel_id": "P076",
+      "weight": 9,
+      "priority": 20,
+      "deadline": 5,
+      "destination": "Zone_10"
+    },
+    {
+      "parcel_id": "P077",
+      "weight": 4,
+      "priority": 59,
+      "deadline": 23,
+      "destination": "Zone_10"
+    },
+    {
+      "parcel_id": "P078",
+      "weight": 12,
+      "priority": 37,
+      "deadline": 3,
+      "destination": "Zone_27"
+    },
+    {
+      "parcel_id": "P079",
+      "weight": 7,
+      "priority": 52,
+      "deadline": 18,
+      "destination": "Zone_30"
+    },
+    {
+      "parcel_id": "P080",
+      "weight": 7,
+      "priority": 17,
+      "deadline": 7,
+      "destination": "Zone_27"
+    },
+    {
+      "parcel_id": "P081",
+      "weight": 7,
+      "priority": 84,
+      "deadline": 23,
+      "destination": "Zone_2"
+    },
+    {
+      "parcel_id": "P082",
+      "weight": 10,
+      "priority": 58,
+      "deadline": 16,
+      "destination": "Zone_1"
+    },
+    {
+      "parcel_id": "P083",
+      "weight": 6,
+      "priority": 48,
+      "deadline": 13,
+      "destination": "Zone_27"
+    },
+    {
+      "parcel_id": "P084",
+      "weight": 9,
+      "priority": 79,
+      "deadline": 20,
+      "destination": "Zone_15"
+    },
+    {
+      "parcel_id": "P085",
+      "weight": 8,
+      "priority": 38,
+      "deadline": 9,
+      "destination": "Zone_28"
+    },
+    {
+      "parcel_id": "P086",
+      "weight": 8,
+      "priority": 13,
+      "deadline": 13,
+      "destination": "Zone_22"
+    },
+    {
+      "parcel_id": "P087",
+      "weight": 11,
+      "priority": 96,
+      "deadline": 13,
+      "destination": "Zone_11"
+    },
+    {
+      "parcel_id": "P088",
+      "weight": 8,
+      "priority": 26,
+      "deadline": 20,
+      "destination": "Zone_35"
+    },
+    {
+      "parcel_id": "P089",
+      "weight": 1,
+      "priority": 60,
+      "deadline": 19,
+      "destination": "Zone_37"
+    },
+    {
+      "parcel_id": "P090",
+      "weight": 11,
+      "priority": 13,
+      "deadline": 3,
+      "destination": "Zone_28"
+    },
+    {
+      "parcel_id": "P091",
+      "weight": 3,
+      "priority": 69,
+      "deadline": 6,
+      "destination": "Zone_4"
+    },
+    {
+      "parcel_id": "P092",
+      "weight": 5,
+      "priority": 58,
+      "deadline": 11,
+      "destination": "Zone_14"
+    },
+    {
+      "parcel_id": "P093",
+      "weight": 8,
+      "priority": 51,
+      "deadline": 11,
+      "destination": "Zone_25"
+    },
+    {
+      "parcel_id": "P094",
+      "weight": 5,
+      "priority": 63,
+      "deadline": 9,
+      "destination": "Zone_6"
+    },
+    {
+      "parcel_id": "P095",
+      "weight": 8,
+      "priority": 12,
+      "deadline": 24,
+      "destination": "Zone_35"
+    },
+    {
+      "parcel_id": "P096",
+      "weight": 1,
+      "priority": 54,
+      "deadline": 8,
+      "destination": "Zone_5"
+    },
+    {
+      "parcel_id": "P097",
+      "weight": 11,
+      "priority": 15,
+      "deadline": 1,
+      "destination": "Zone_16"
+    },
+    {
+      "parcel_id": "P098",
+      "weight": 4,
+      "priority": 12,
+      "deadline": 20,
+      "destination": "Zone_10"
+    },
+    {
+      "parcel_id": "P099",
+      "weight": 4,
+      "priority": 26,
+      "deadline": 16,
+      "destination": "Zone_8"
+    },
+    {
+      "parcel_id": "P100",
+      "weight": 10,
+      "priority": 37,
+      "deadline": 15,
+      "destination": "Zone_17"
+    }
+  ],
+  "city_graph": {
+    "Depot": {
+      "Zone_1": 2,
+      "Zone_3": 6,
+      "Zone_4": 4,
+      "Zone_6": 2,
+      "Zone_7": 8,
+      "Zone_9": 8,
+      "Zone_29": 11
+    },
+    "Zone_1": {
+      "Depot": 2,
+      "Zone_2": 9,
+      "Zone_22": 16,
+      "Zone_29": 9,
+      "Zone_7": 14,
+      "Zone_37": 20
+    },
+    "Zone_2": {
+      "Zone_1": 9,
+      "Zone_19": 14,
+      "Zone_31": 9,
+      "Zone_14": 13,
+      "Zone_21": 5
+    },
+    "Zone_3": {
+      "Depot": 6,
+      "Zone_8": 18,
+      "Zone_11": 16,
+      "Zone_20": 13,
+      "Zone_7": 7,
+      "Zone_14": 5,
+      "Zone_6": 4,
+      "Zone_34": 3,
+      "Zone_37": 20,
+      "Zone_10": 19
+    },
+    "Zone_4": {
+      "Depot": 4,
+      "Zone_5": 15,
+      "Zone_17": 8,
+      "Zone_37": 7,
+      "Zone_13": 21,
+      "Zone_24": 15,
+      "Zone_14": 13,
+      "Zone_38": 24
+    },
+    "Zone_5": {
+      "Zone_4": 15,
+      "Zone_31": 5,
+      "Zone_15": 8,
+      "Zone_11": 5,
+      "Zone_39": 16
+    },
+    "Zone_6": {
+      "Depot": 2,
+      "Zone_32": 14,
+      "Zone_19": 23,
+      "Zone_27": 14,
+      "Zone_3": 4
+    },
+    "Zone_7": {
+      "Depot": 8,
+      "Zone_3": 7,
+      "Zone_34": 11,
+      "Zone_21": 12,
+      "Zone_1": 14,
+      "Zone_28": 10
+    },
+    "Zone_8": {
+      "Zone_3": 18,
+      "Zone_10": 15,
+      "Zone_15": 20,
+      "Zone_34": 7,
+      "Zone_36": 21
+    },
+    "Zone_9": {
+      "Depot": 8,
+      "Zone_12": 10,
+      "Zone_29": 11,
+      "Zone_23": 8
+    },
+    "Zone_10": {
+      "Zone_8": 15,
+      "Zone_16": 10,
+      "Zone_18": 5,
+      "Zone_39": 16,
+      "Zone_27": 22,
+      "Zone_24": 3,
+      "Zone_3": 19
+    },
+    "Zone_11": {
+      "Zone_3": 16,
+      "Zone_15": 15,
+      "Zone_21": 10,
+      "Zone_32": 19,
+      "Zone_27": 11,
+      "Zone_5": 5
+    },
+    "Zone_12": {
+      "Zone_9": 10,
+      "Zone_13": 2,
+      "Zone_14": 7,
+      "Zone_24": 4,
+      "Zone_19": 15,
+      "Zone_26": 6,
+      "Zone_15": 9,
+      "Zone_18": 9
+    },
+    "Zone_13": {
+      "Zone_12": 2,
+      "Zone_36": 10,
+      "Zone_4": 21,
+      "Zone_20": 23,
+      "Zone_27": 20,
+      "Zone_31": 20,
+      "Zone_25": 4
+    },
+    "Zone_14": {
+      "Zone_12": 7,
+      "Zone_35": 24,
+      "Zone_2": 13,
+      "Zone_23": 7,
+      "Zone_4": 13,
+      "Zone_37": 10,
+      "Zone_3": 5
+    },
+    "Zone_15": {
+      "Zone_11": 15,
+      "Zone_8": 20,
+      "Zone_19": 4,
+      "Zone_36": 5,
+      "Zone_32": 11,
+      "Zone_30": 18,
+      "Zone_12": 9,
+      "Zone_29": 5,
+      "Zone_5": 8,
+      "Zone_25": 6
+    },
+    "Zone_16": {
+      "Zone_10": 10,
+      "Zone_34": 21,
+      "Zone_35": 3,
+      "Zone_33": 22,
+      "Zone_24": 17
+    },
+    "Zone_17": {
+      "Zone_4": 8,
+      "Zone_23": 5,
+      "Zone_25": 11,
+      "Zone_33": 16,
+      "Zone_24": 23
+    },
+    "Zone_18": {
+      "Zone_10": 5,
+      "Zone_27": 8,
+      "Zone_12": 9
+    },
+    "Zone_19": {
+      "Zone_2": 14,
+      "Zone_6": 23,
+      "Zone_15": 4,
+      "Zone_12": 15
+    },
+    "Zone_20": {
+      "Zone_3": 13,
+      "Zone_26": 13,
+      "Zone_13": 23,
+      "Zone_38": 18
+    },
+    "Zone_21": {
+      "Zone_11": 10,
+      "Zone_7": 12,
+      "Zone_2": 5,
+      "Zone_25": 6
+    },
+    "Zone_22": {
+      "Zone_1": 16,
+      "Zone_28": 4
+    },
+    "Zone_23": {
+      "Zone_17": 5,
+      "Zone_34": 7,
+      "Zone_35": 13,
+      "Zone_14": 7,
+      "Zone_9": 8,
+      "Zone_28": 19
+    },
+    "Zone_24": {
+      "Zone_12": 4,
+      "Zone_30": 11,
+      "Zone_17": 23,
+      "Zone_4": 15,
+      "Zone_10": 3,
+      "Zone_16": 17
+    },
+    "Zone_25": {
+      "Zone_17": 11,
+      "Zone_31": 23,
+      "Zone_21": 6,
+      "Zone_13": 4,
+      "Zone_15": 6
+    },
+    "Zone_26": {
+      "Zone_20": 13,
+      "Zone_12": 6,
+      "Zone_27": 17,
+      "Zone_31": 18
+    },
+    "Zone_27": {
+      "Zone_18": 8,
+      "Zone_37": 15,
+      "Zone_10": 22,
+      "Zone_13": 20,
+      "Zone_6": 14,
+      "Zone_26": 17,
+      "Zone_11": 11
+    },
+    "Zone_28": {
+      "Zone_22": 4,
+      "Zone_23": 19,
+      "Zone_7": 10,
+      "Zone_34": 7,
+      "Zone_35": 6
+    },
+    "Zone_29": {
+      "Zone_1": 9,
+      "Zone_9": 11,
+      "Zone_38": 19,
+      "Depot": 11,
+      "Zone_15": 5
+    },
+    "Zone_30": {
+      "Zone_24": 11,
+      "Zone_35": 8,
+      "Zone_15": 18,
+      "Zone_32": 19
+    },
+    "Zone_31": {
+      "Zone_2": 9,
+      "Zone_25": 23,
+      "Zone_32": 5,
+      "Zone_5": 5,
+      "Zone_13": 20,
+      "Zone_26": 18,
+      "Zone_35": 7
+    },
+    "Zone_32": {
+      "Zone_6": 14,
+      "Zone_31": 5,
+      "Zone_11": 19,
+      "Zone_38": 9,
+      "Zone_15": 11,
+      "Zone_30": 19
+    },
+    "Zone_33": {
+      "Zone_17": 16,
+      "Zone_34": 3,
+      "Zone_16": 22
+    },
+    "Zone_34": {
+      "Zone_23": 7,
+      "Zone_38": 9,
+      "Zone_16": 21,
+      "Zone_7": 11,
+      "Zone_33": 3,
+      "Zone_8": 7,
+      "Zone_28": 7,
+      "Zone_3": 3
+    },
+    "Zone_35": {
+      "Zone_23": 13,
+      "Zone_14": 24,
+      "Zone_16": 3,
+      "Zone_30": 8,
+      "Zone_28": 6,
+      "Zone_31": 7
+    },
+    "Zone_36": {
+      "Zone_13": 10,
+      "Zone_15": 5,
+      "Zone_8": 21
+    },
+    "Zone_37": {
+      "Zone_4": 7,
+      "Zone_27": 15,
+      "Zone_1": 20,
+      "Zone_14": 10,
+      "Zone_3": 20,
+      "Zone_38": 4
+    },
+    "Zone_38": {
+      "Zone_34": 9,
+      "Zone_29": 19,
+      "Zone_32": 9,
+      "Zone_20": 18,
+      "Zone_4": 24,
+      "Zone_37": 4
+    },
+    "Zone_39": {
+      "Zone_10": 16,
+      "Zone_5": 16
+    }
+  }
+}

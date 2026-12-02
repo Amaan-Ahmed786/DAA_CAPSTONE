@@ -1,0 +1,78 @@
+{
+  "depot": "Depot",
+  "vehicle_capacity": 15,
+  "parcels": [
+    {
+      "parcel_id": "P101",
+      "weight": 4,
+      "priority": 60,
+      "deadline": 5,
+      "destination": "Zone_A"
+    },
+    {
+      "parcel_id": "P102",
+      "weight": 6,
+      "priority": 80,
+      "deadline": 2,
+      "destination": "Zone_B"
+    },
+    {
+      "parcel_id": "P103",
+      "weight": 3,
+      "priority": 40,
+      "deadline": 4,
+      "destination": "Zone_C"
+    },
+    {
+      "parcel_id": "P104",
+      "weight": 5,
+      "priority": 70,
+      "deadline": 2,
+      "destination": "Zone_D"
+    },
+    {
+      "parcel_id": "P105",
+      "weight": 7,
+      "priority": 95,
+      "deadline": 1,
+      "destination": "Zone_E"
+    },
+    {
+      "parcel_id": "P106",
+      "weight": 2,
+      "priority": 30,
+      "deadline": 6,
+      "destination": "Zone_A"
+    }
+  ],
+  "city_graph": {
+    "Depot": {
+      "Zone_A": 4,
+      "Zone_B": 2
+    },
+    "Zone_A": {
+      "Depot": 4,
+      "Zone_B": 5,
+      "Zone_C": 10
+    },
+    "Zone_B": {
+      "Depot": 2,
+      "Zone_A": 5,
+      "Zone_D": 3
+    },
+    "Zone_C": {
+      "Zone_A": 10,
+      "Zone_D": 4,
+      "Zone_E": 2
+    },
+    "Zone_D": {
+      "Zone_B": 3,
+      "Zone_C": 4,
+      "Zone_E": 6
+    },
+    "Zone_E": {
+      "Zone_C": 2,
+      "Zone_D": 6
+    }
+  }
+}
